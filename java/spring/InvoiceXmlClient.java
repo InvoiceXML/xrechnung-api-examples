@@ -5,7 +5,7 @@
 // straight into a Spring Boot service without adding a second HTTP client.
 //
 // Get API key: https://www.invoicexml.com/account/authentication
-// Docs:        https://www.invoicexml.com/docs/api
+// Docs:        https://www.invoicexml.com/docs
 //
 // Change the package to your own. Wiring: see InvoiceXmlConfig.java.
 

@@ -307,7 +307,7 @@ XRechnung is one of several formats in the European e-invoicing landscape. If yo
 - **Peppol BIS Billing 3.0**: UBL-based subset exchanged over the Peppol network, the channel many German authorities receive XRechnung through.
 - **EN 16931**: the European norm that underlies XRechnung, ZUGFeRD, Factur-X, and Peppol BIS.
 
-For a side-by-side comparison of when to use which format, see the [e-invoicing standards comparison on invoicexml.com](https://www.invoicexml.com/standards).
+Each format has its own overview page on invoicexml.com: [ZUGFeRD](https://www.invoicexml.com/zugferd), [Factur-X](https://www.invoicexml.com/facturx), [UBL](https://www.invoicexml.com/ubl), [Peppol](https://www.invoicexml.com/peppol), [XRechnung](https://www.invoicexml.com/xrechnung) and [CII](https://www.invoicexml.com/cii).
 
 ---
 
