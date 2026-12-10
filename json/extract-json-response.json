@@ -102,9 +102,13 @@
       "paymentMeansCode": "58",
       "paymentMeansText": "SEPA credit transfer to the main account",
       "remittanceInformation": "INV-2026-0042",
-      "paymentAccountIdentifier": "DE89370400440532013000",
-      "paymentAccountName": "Muster Lieferant GmbH",
-      "bic": "COBADEFFXXX",
+      "paymentAccounts": [
+        {
+          "paymentAccountIdentifier": "DE89370400440532013000",
+          "paymentAccountName": "Muster Lieferant GmbH",
+          "bic": "COBADEFFXXX"
+        }
+      ],
       "mandateReference": "MNDT-2026-0042",
       "paymentTerms": "Payment within 30 days net. 2% discount if paid within 10 days."
     },

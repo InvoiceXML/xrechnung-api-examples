@@ -64,7 +64,7 @@ const payload = {
             postalAddress: { line1: 'Behördenstraße 5', city: 'Bonn', postCode: '53113', country: 'DE' },
             electronicAddress: { identifier: '991-12345-67', schemeId: '0204' },
         },
-        paymentDetails: { paymentAccountIdentifier: 'DE89370400440532013000' },
+        paymentDetails: { paymentAccounts: [{ paymentAccountIdentifier: 'DE89370400440532013000' }] },
         lines: [{
             quantity:       10,
             priceDetails:   { netPrice: 150.00 },

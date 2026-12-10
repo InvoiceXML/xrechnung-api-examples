@@ -69,7 +69,7 @@ public static class CreateXRechnung
                     },
                     electronicAddress = new { identifier = "991-12345-67", schemeId = "0204" }
                 },
-                paymentDetails = new { paymentAccountIdentifier = "DE89370400440532013000" },
+                paymentDetails = new { paymentAccounts = new[] { new { paymentAccountIdentifier = "DE89370400440532013000" } } },
                 lines = new[]
                 {
                     new

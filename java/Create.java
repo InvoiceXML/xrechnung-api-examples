@@ -51,7 +51,7 @@ public class Create {
                   },
                   "electronicAddress": { "identifier": "991-12345-67", "schemeId": "0204" }
                 },
-                "paymentDetails": { "paymentAccountIdentifier": "DE89370400440532013000" },
+                "paymentDetails": { "paymentAccounts": [ { "paymentAccountIdentifier": "DE89370400440532013000" } ] },
                 "lines": [
                   {
                     "quantity": 10,

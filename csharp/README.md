@@ -72,7 +72,7 @@ var payload = new
             postalAddress     = new { line1 = "Behördenstraße 5", city = "Bonn", postCode = "53113", country = "DE" },
             electronicAddress = new { identifier = "991-12345-67", schemeId = "0204" }
         },
-        paymentDetails = new { paymentAccountIdentifier = "DE89370400440532013000" },
+        paymentDetails = new { paymentAccounts = new[] { new { paymentAccountIdentifier = "DE89370400440532013000" } } },
         lines = new[]
         {
             new {
